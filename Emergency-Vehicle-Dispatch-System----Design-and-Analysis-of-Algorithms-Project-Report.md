@@ -75,5 +75,15 @@ Now lets revert the data test the shortest distance for 53, where the vehicle sh
 
 ![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/6.JPG)
 
+### Efficiency of Algorithm:
 
+**Best Case:** O(1) , if the requested vehicle is available in same zip code.
 
+**Average Case\Worst Case:** Usually, for a Dijkstra’s algorithm the efficiency is the order of n^2,
+since this algorithm uses Min heap concept, building heap takes O(nodes Log(nodes)) time(which does not have to be considered), inner loop which traces the adjacent edges and calculates the distance are executed in O(nodes+edges) times. After the inner loop, the node is deleted and re heapified which takes O(Log(nodes)) time. So overall time complexity is
+
+O(nodes+edges) * O(Log(nodes))) = O(edges Log(nodes))
+
+This algorithm can be enhanced to use Fibonacci Heap which takes O(1) for updating the heap nodes instead of Min heap which uses O(logn).
+
+The same is verified in the program also. Refer Git Hub source for implementation and validation.
