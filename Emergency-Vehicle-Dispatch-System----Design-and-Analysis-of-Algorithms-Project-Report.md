@@ -71,7 +71,9 @@ Choose shortest zip between two neighboring zips. 50 to 52 is 3.2 and 51 to 52 i
 
 Case 4:
 
-Now testing the shortest distance for 53, where the vehicle should choose the path 56-->55-->54-->53 as calculated above
+Now lets revert the data test the shortest distance for 53, where the vehicle should choose the path 56-->55-->54-->53 as calculated above
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/6.JPG)
 
 
 
