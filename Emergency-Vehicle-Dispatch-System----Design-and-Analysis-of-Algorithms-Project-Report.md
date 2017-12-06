@@ -1,10 +1,10 @@
-Design and Analysis of Algorithms Project Report:
+# Design and Analysis of Algorithms Project Report:
 
-Emergency Vehicle Dispatch System
+## Emergency Vehicle Dispatch System
 
 The project is built on Dijkstra's shortest path algorithm using min heap.
 
-Below is the pseudo-code of the procedure:
+### Below is the pseudo-code of the procedure:
 
 1. Construct a Min Heap with object (vertex, distance and path) as nodes.
 2. Iterating through the nodes, extract minimum node, calculate the distance between the
