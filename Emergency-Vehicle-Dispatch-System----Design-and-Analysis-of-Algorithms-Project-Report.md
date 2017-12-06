@@ -14,3 +14,64 @@ other linked nodes and update in the Min Heap.
 
 Below is the example 
 
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/diagram.jpeg)
+
+Below is the calculation for closest available Ambulance for 64153:
+Note: Path and distance between two zip codes are retrieved from a dataset.
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/Calc1.JPG)
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/Calc2.JPG)
+
+From the calculations above we can conclude that for an ambulance to reach 64153
+from 64156 (56-->55-->54-->53) the distance is 5.9
+from 64159 (59-->58-->53) the distance is 6.6
+from 64150 (50-->56-->55-->54-->53) the distance is 7.5
+Out of all these, the minimum is 5.9 and thus algorithm chooses 56-->55-->54-->53 path.
+
+Implementation of Algorithm:
+
+Font End Angular 4 JS.
+
+Back End Spring boot integrated with Mongo DB.
+
+Below are the sample document entries in mlab:
+
+Ambulance availability document
+ 
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/Ambulance-mlab.JPG)
+
+Distance between zip codes
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/Distance-mlab.JPG)
+
+Case 1:
+
+If the requested vehicle is available in same zip code:
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/1.JPG)
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/2.JPG)
+
+Case 2:
+
+If the requested vehicle is in neighboring zip code:
+
+Vehicle will be sent to the requested zip code. That is it's entry will be added to requested zip and deleted from the other.
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/3.JPG)
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/4.JPG)
+
+Case 3:
+
+Choose shortest zip between two neighboring zips. 50 to 52 is 3.2 and 51 to 52 is 5.5, so vehicle will be sent from 50.
+
+![](https://github.com/VinuthnaGummadi/EmergencyVehicleDispatchSystem/blob/master/documentation/5.JPG)
+
+Case 4:
+
+Now testing the shortest distance for 53, where the vehicle should choose the path 56-->55-->54-->53 as calculated above
+
+
+
