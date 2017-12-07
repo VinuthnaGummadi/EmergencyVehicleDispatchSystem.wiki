@@ -7,8 +7,7 @@ The project is built on Dijkstra's shortest path algorithm using min heap.
 ### Below is the pseudo-code of the algorithm:
 
 1. Construct a Min Heap with object (zip, distance and path) as nodes.
-2. Iterating through the nodes, extract minimum heap node, calculate the distance between the
-other linked nodes and update in the Min Heap(using decrease-key() which heapifies the parents.).
+2. Iterating through the nodes, extract minimum heap node, loop through all linked nodes, calculate the distance and update in the Min Heap(using decrease-key() which heapifies the parents.).
 4. Continue the steps 2 until all nodes are visited and return the min path with distance.
 
 ### Below is the example 
